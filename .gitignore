@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# Output (pipeline results)
+output/
+
+# Video files
+videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# MediaPipe model
+*.task
+
+# 3D model assets
+*.fbx
+*.zip
+
+# Unity project (full project, not the reusable scripts)
+My project/
+
+# Reports
+*.hwp
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
